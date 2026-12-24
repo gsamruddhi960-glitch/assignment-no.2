@@ -1,0 +1,7 @@
+Stakeholders are people who interact with the system or are affected by its functionality.
+Sr. No.	Stakeholder	Role and Responsibility
+1	Student	Registers and participates in events.
+2	Admin	Manages events and approves participation.
+3	Faculty Coordinator	Monitors student participation.
+4	System Tester	Tests and validates system functionality.
+5	Management	Reviews event and participation reports.
