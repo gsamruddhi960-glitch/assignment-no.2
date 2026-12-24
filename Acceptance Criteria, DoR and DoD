@@ -1,0 +1,50 @@
+Acceptance Criteria (Given–When–Then)
+
+Acceptance criteria define the conditions that must be satisfied for a user story to be considered complete.
+US-1: Student Registration
+
+    Given: The student is on the registration page.
+    When: The student enters valid details and clicks the Register button.
+    Then: The system should create a new student account successfully.
+
+US-2: Student Login
+
+    Given: The student has a registered account.
+    When: The student enters correct login credentials.
+    Then: The system should log in the student successfully.
+
+US-3: View Events
+
+    Given: The student is logged into the system.
+    When: The student opens the events page.
+    Then: The system should display a list of upcoming events.
+
+US-4: Event Registration
+
+    Given: The student is logged in and an event is available for registration.
+    When: The student clicks on the Register button.
+    Then: The system should record the registration and display a confirmation message.
+
+US-5: Add Events
+
+    Given: The admin is logged into the system.
+    When: The admin enters valid event details and submits them.
+    Then: The system should successfully add the new event.
+
+US-6: Approve Participation
+
+    Given: A student has registered for an event.
+    When: The admin approves the participation request.
+    Then: The student's registration status should change to Approved.
+
+US-7: View Participation Reports
+
+    Given: The faculty coordinator is logged into the system.
+    When: The coordinator opens the participation reports section.
+    Then: The system should display student participation details.
+
+US-8: Manage Student Records
+
+    Given: The admin is logged into the system.
+    When: The admin updates student information.
+    Then: The system should save the updated student records.
